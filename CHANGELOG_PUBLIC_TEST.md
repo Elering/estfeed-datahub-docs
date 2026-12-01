@@ -1,3 +1,9 @@
+## 2026-11-30
+
+|                                   Issue                                  | Type |Priority|                                         Title                                         |
+|--------------------------------------------------------------------------|------|--------|---------------------------------------------------------------------------------------|
+|  [EDH-12469](https://github.com/Elering/estfeed-datahub-docs/issues/220) |  Bug |  High  |  GAS SUPPLY agreement cannot be added > 48 hours in the past (agreement coordination) |
+
 ## 2026-11-24
 
 |                                   Issue                                  | Type |Priority|                                                                          Title                                                                          |
