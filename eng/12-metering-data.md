@@ -30,6 +30,9 @@
 
 ## Introduction
 
+> [!WARNING] 
+> As of 01.01.2027, open suppliers will no longer be able to request metering data based on an external authorization (LegalConsent). The customer must grant the open supplier access via the Estfeed Customer Portal.
+
 Metering data is measured or forecasted active energy quantities related to a specific metering point for a defined time period. Metering data is the basis for billing and market processes.
 
 Metering data is submitted by metering point managers, such as grid operators, line operators and other market participants who have the right to submit data for the relevant metering point. Metering data is used by other market participants, mainly open suppliers, balance responsible parties and other entitled parties.
@@ -173,7 +176,7 @@ The following main options are available for making metering data requests:
 ### External consent
 
 > [!WARNING]
-> As of 01.2027, the use of external consent is no longer allowed and the user must be directed to share access rights in the Estfeed client portal.
+> As of 01.01.2027, the use of external consent is no longer allowed and the user must be directed to share access rights in the Estfeed client portal. All requests containing legalConsent = true value will be rejected.
 
 Both natural and legal persons can grant access rights to their data through the client portal. The general principles of access rights are described in the document [Role-based access rights](03.01-role-based-access-rights.md).
 

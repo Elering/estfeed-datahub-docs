@@ -35,6 +35,9 @@
 > NB! 2027 aasta 1. kvartalil võtame kasutusele mõõtepunkti API-de V3 versioonid. Alates mõõtepunkti API V3 versioonidest tulevad elektri-, gaasi- ja agregeerimise mõõtepunktidele eraldi API-d. 
 > Mõõtepunkti V2 API-d jäävad peale V3 API-de kasutuselevõttu paralleelselt kasutusele kuueks kuuks. 
 
+> [!WARNING] 
+> Alates 01.01.2027 ei ole võimalik avatud tarnijatel küsida mõõtepunkte süsteemivälise volituse ehk LegalConsent alusel. Klient pean andma avatud tarnijale ligipääsu Estfeedi kliendiportaali kaudu.
+
 
 Mõõtepunkt on seade, mis mõõdab energia tarbimise ja tootmise koguseid teatud asukohas.
 

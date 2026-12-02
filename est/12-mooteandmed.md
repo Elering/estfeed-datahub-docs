@@ -31,6 +31,9 @@
 
 ## Sissejuhatus
 
+> [!WARNING] 
+> Alates 01.01.2027 ei ole võimalik avatud tarnijatel küsida mõõteandmeid süsteemivälise volituse ehk LegalConsent alusel. Klient pean andma avatud tarnijale ligipääsu Estfeedi kliendiportaali kaudu.
+
 Mõõteandmed on konkreetse mõõtepunktiga seotud mõõdetud või prognoositud aktiivenergia kogused kindla ajaperioodi kohta. Mõõteandmed on arvelduse ja turuprotsesside aluseks.
 
 Mõõteandmeid esitavad mõõtepunkti haldurid, näiteks võrguettevõtjad, liinivaldajad ja teised turuosalised, kellel on õigus vastava mõõtepunkti andmeid edastada. Mõõteandmeid kasutavad teised turuosalised, peamiselt avatud tarnijad, bilansihaldurid ja muud õigustatud osapooled.
@@ -184,7 +187,7 @@ Mõõteandmete päringute tegemiseks on järgmised peamised võimalused:
 ### Süsteemiväline nõusolek
 
 > [!WARNING]
-> Alates 01.2027 pole süsteemivälise nõusoleku kasutamine enam lubatud ja kasutaja peab suunama ligipääsuõigust jagama Estfeedi kliendiportaali.
+> Alates 01.01.2027 pole süsteemivälise nõusoleku kasutamine enam lubatud ja kasutaja peab suunama ligipääsuõigust jagama Estfeedi kliendiportaali. Kõik päringud, mis sisaldavad legalConsent = true väärtust lükatakse tagasi.
 
 Nii füüsiline kui ka juriidiline isik saab anda oma andmetele ligipääsuõiguse kliendiportaali kaudu. Ligipääsuõiguste üldised põhimõtted on kirjeldatud dokumendis [Rollipõhised ligipääsuõigused](03.01-rollipohised-ligipaasuoigused.md).
 

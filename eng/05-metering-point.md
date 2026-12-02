@@ -32,7 +32,10 @@
 
 > [!WARNING] 
 > Important! In Q1 2027, Version 3 (V3) of the metering point APIs will be introduced. Starting from Metering Point API V3, separate APIs will be provided for electricity, natural gas, and aggregation metering points. 
-> Metering Point V2 APIs will remain available in parallel for six months after the V3 APIs are introduced. 
+> Metering Point V2 APIs will remain available in parallel for six months after the V3 APIs are introduced.
+
+> [!WARNING] 
+> As of 01.01.2027, open suppliers will no longer be able to request metering point data based on an external authorization (LegalConsent). The customer must grant the open supplier access via the Estfeed Customer Portal.
 
 
 A metering point is a device that measures the amount of energy consumed and produced at a given location.
